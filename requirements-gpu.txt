@@ -1,0 +1,3 @@
+# Needed to run the models (GPU recommended)
+-r requirements.txt
+rfdetr==1.9.2
