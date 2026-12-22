@@ -1,0 +1,7 @@
+# Needed for everything except running the models
+dtreg==1.1.2
+matplotlib>=3.8
+pandas>=2.0
+Pillow>=10.0
+pycocotools>=2.0.7
+tqdm>=4.66
